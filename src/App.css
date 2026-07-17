@@ -1,42 +1,176 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#FAF7F2;
+  color:#292929;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+a{
+  text-decoration:none;
+  color:inherit;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.header{
+  background:#CE2829;
+  color:white;
+  padding:25px;
+  text-align:center;
 }
 
-.card {
-  padding: 2em;
+.logo{
+  font-size:2rem;
+  font-weight:bold;
 }
 
-.read-the-docs {
-  color: #888;
+.hero{
+  background:#CE2829;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero-top{
+  color:#FDC913;
+  margin-bottom:20px;
+  font-size:20px;
+}
+
+.hero h1{
+  font-size:56px;
+  line-height:70px;
+  margin-bottom:40px;
+}
+
+.order-btn{
+  background:#FDC913;
+  border:none;
+  padding:15px 35px;
+  border-radius:40px;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:bold;
+}
+
+.pizza-info{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+.pizza-price{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:20px 0;
+}
+
+form{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+
+input[type=text]{
+  width:100%;
+  padding:14px;
+  margin:10px 0 20px;
+}
+
+select{
+  width:100%;
+  padding:14px;
+  margin:20px 0;
+}
+
+textarea{
+  width:100%;
+  padding:15px;
+  resize:none;
+  margin-top:20px;
+}
+
+.ingredient-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin-top:20px;
+}
+
+.ingredient-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.order-summary{
+  margin-top:40px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:20px;
+}
+
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  margin:15px 0;
+}
+
+.total-row{
+  color:#CE2829;
+  font-size:20px;
+}
+
+button[type=submit]{
+  width:100%;
+  padding:18px;
+  background:#FDC913;
+  border:none;
+  border-radius:8px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:30px;
+}
+
+button:disabled{
+  opacity:.5;
+  cursor:not-allowed;
+}
+
+.success{
+  max-width:800px;
+  margin:auto;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.success-summary{
+  text-align:left;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:25px;
+  margin:30px 0;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+line-height:48px;
+}
+
+.ingredient-grid{
+grid-template-columns:1fr;
+}
+
+.pizza-price{
+flex-direction:column;
+gap:20px;
+}
+
 }
